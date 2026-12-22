@@ -1,27 +1,122 @@
 [
-["ELIF","[casual, on the phone, a little tired] Yok anne, kararım kesin. Yarın satıyorum bu dükkânı."],
-["ELIF","[slightly annoyed] Kapattık amca."],
-["RIZA","[calm, warm] Kızım… benim dedene on yıl borcum var."],
-["ELIF","[amused, laughing softly] On yıl mı? Amca, faiziyle hesaplasak dükkânı sen alırsın."],
-["RIZA","[calm] Defter tezgâhın altında. Kırmızı kaplı."],
-["ELIF","[surprised, curious] Ben bu dükkânda büyüdüm. Bunu hiç görmedim."],
-["RIZA","[quietly] Görme diye oradaydı."],
-["ELIF","[reading slowly, curious] Ayşe Hanım, iki yıl. Kasap Nuri, altı ay. Rıza Bey… on yıl. [confused] İyi de, bunun lirası nerede?"],
-["RIZA","[softly, serious] Lira değil kızım. Ömür."],
-["ELIF","[confused] Nasıl yani, ömür?"],
-["RIZA","[nostalgic, slow, emotional] On sene önce doktorlar bana bir gece verdi. O gece buraya ekmek almaya geldim. Deden yüzüme baktı, yaz deftere, dedi. Ertesi sabah uyandım. Sonraki sabah da."],
-["ELIF","[worried, gentle] Amca, sen iyi misin? Otur şöyle, bir su vereyim."],
-["RIZA","[tender, voice slightly breaking] Torunumun düğününü gördüm. Bebeğini kucağıma verdiler. Her gününe değdi."],
-["RIZA","[peaceful] Vadem bu gece."],
-["ELIF","[panicked] Dur, ben birini arayayım. Amca, dur!"],
-["RIZA","[smiling, very soft] Dedene çok benziyorsun."],
-["ELIF","[scared, trembling] Amca? … Rıza Bey?"],
-["ELIF","[whispers, frightened] Elif… yirmi dört yıl."],
-["ELIF","[whispers, breath catching] Ben… yirmi dört yaşındayım."],
-["TAHSILDAR","[cold, polite, slow] İyi akşamlar, Elif Hanım. Tahsilata geldim."],
-["ELIF","[nervous, trying to be firm] Kapattık."],
-["TAHSILDAR","[calm, menacing] Biliyorum. Ben hep kapanışta gelirim."],
-["TAHSILDAR","[slow, cold] Yirmi dört yıl. Peşin alayım."],
-["ELIF","[nervous, small voice] Veresiye… yazsak?"],
-["TAHSILDAR","[low, amused, sinister] Dedeniz de… aynen böyle demişti."]
+ [
+  "ELIF",
+  "[casual, on the phone, a little tired] Yok anne, kararım kesin. Yarın satıyorum bu dükkânı."
+ ],
+ [
+  "ELIF",
+  "[slightly annoyed] Kapattık amca."
+ ],
+ [
+  "RIZA",
+  "[calm, warm] Kızım… benim dedene on yıl borcum var."
+ ],
+ [
+  "ELIF",
+  "[amused, laughing softly] On yıl mı? Amca, faiziyle hesaplasak dükkânı sen alırsın."
+ ],
+ [
+  "RIZA",
+  "[calm] Defter tezgâhın altında. Kırmızı kaplı."
+ ],
+ [
+  "ELIF",
+  "[surprised, curious] Ben bu dükkânda büyüdüm. Bunu hiç görmedim."
+ ],
+ [
+  "RIZA",
+  "[quietly] Görme diye oradaydı."
+ ],
+ [
+  "ELIF",
+  "[reading slowly, curious] Ayşe Hanım, iki yıl. Kasap Nuri, altı ay. Rıza Bey… on yıl. [confused] İyi de, bunun lirası nerede?"
+ ],
+ [
+  "RIZA",
+  "[softly, serious] Lira değil kızım. Ömür."
+ ],
+ [
+  "ELIF",
+  "[confused] Nasıl yani, ömür?"
+ ],
+ [
+  "RIZA",
+  "[nostalgic, slow, emotional] On sene önce doktorlar bana bir gece verdi. O gece buraya ekmek almaya geldim. Deden yüzüme baktı, yaz deftere, dedi. Ertesi sabah uyandım. Sonraki sabah da."
+ ],
+ [
+  "ELIF",
+  "[worried, gentle] Amca, sen iyi misin? Otur şöyle, bir su vereyim."
+ ],
+ [
+  "RIZA",
+  "[tender, voice slightly breaking] Torunumun düğününü gördüm. Bebeğini kucağıma verdiler. Her gününe değdi."
+ ],
+ [
+  "RIZA",
+  "[peaceful] Vadem bu gece."
+ ],
+ [
+  "ELIF",
+  "[panicked] Dur, ben birini arayayım. Amca, dur!"
+ ],
+ [
+  "RIZA",
+  "[smiling, very soft] Dedene çok benziyorsun."
+ ],
+ [
+  "ELIF",
+  "[scared, trembling] Amca? … Rıza Bey?"
+ ],
+ [
+  "ELIF",
+  "[whispers, frightened] Elif… yirmi dört yıl."
+ ],
+ [
+  "ELIF",
+  "[whispers, breath catching] Ben… yirmi dört yaşındayım."
+ ],
+ [
+  "TAHSILDAR",
+  "[cold, polite, slow] İyi akşamlar, Elif Hanım. Tahsilata geldim."
+ ],
+ [
+  "ELIF",
+  "[nervous, trying to be firm] Kapattık."
+ ],
+ [
+  "TAHSILDAR",
+  "[calm, menacing] Biliyorum. Ben hep kapanışta gelirim."
+ ],
+ [
+  "TAHSILDAR",
+  "[slow, cold] Yirmi dört yıl. Peşin alayım."
+ ],
+ [
+  "ELIF",
+  "[nervous, small voice] Veresiye… yazsak?"
+ ],
+ [
+  "TAHSILDAR",
+  "[low, amused, sinister] Dedeniz de… aynen böyle demişti."
+ ],
+ [
+  "ELIF",
+  "[hushed, haunted, close to the mic] Dedem bu deftere para yazmazdı… ömür yazardı."
+ ],
+ [
+  "ELIF",
+  "[whispers, trembling] Bu gece… sıra bana geldi."
+ ],
+ [
+  "ELIF",
+  "[confused, voice shaking] Benim dedem… altı ay önce öldü."
+ ],
+ [
+  "TAHSILDAR",
+  "[low, quietly amused] Öldü mü? Defterde hâlâ… borçlu görünüyor."
+ ],
+ [
+  "DEDE",
+  "[urgent, breathless, desperate warning] Elif! Kızım, sakın… sakın o kalemi eline alma!"
+ ]
 ]

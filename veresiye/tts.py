@@ -1,5 +1,5 @@
 import json,base64,urllib.request,sys,os,subprocess
-V={"ELIF":"yLicw52DLpAN2Snhr13z","RIZA":"V6jwrhELTameIoMZ1qOx","TAHSILDAR":"GYYjvYBUewPSDNmt60NS"}
+V={"ELIF":"yLicw52DLpAN2Snhr13z","RIZA":"V6jwrhELTameIoMZ1qOx","TAHSILDAR":"GYYjvYBUewPSDNmt60NS","DEDE":"0DihkedLJYKoWg7H1u4d"}
 L=json.load(open('senaryo.json')); only=[int(x) for x in sys.argv[1:]] or range(len(L))
 for i in only:
     s,t=L[i]
