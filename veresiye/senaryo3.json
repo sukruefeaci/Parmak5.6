@@ -1,0 +1,70 @@
+[
+ [
+  "ELIF",
+  "[whispers, terrified] Burada kimse yok. Ama kapı… içeriden çalındı."
+ ],
+ [
+  "ELIF",
+  "[whispers, uneasy] Terlikler… hâlâ sıcak."
+ ],
+ [
+  "ELIF",
+  "[awed whisper] Yüzlerce defter… Hepsi dedemin el yazısı."
+ ],
+ [
+  "ELIF",
+  "[startled whisper] Kim konuşuyor?"
+ ],
+ [
+  "RIZA",
+  "(1. bölümden)"
+ ],
+ [
+  "ELIF",
+  "[tearful, stunned] Rıza amca… Sesin burada kalmış."
+ ],
+ [
+  "AYSE",
+  "[pleading, crying] Halil, iki yılımı al. Yeter ki oğlum uyansın."
+ ],
+ [
+  "ELIF",
+  "[whispers, realizing] Bunlar defter değil. Bunlar… verilmiş ömürler."
+ ],
+ [
+  "ELIF",
+  "[alarmed] Saat dört mü? Gireli beş dakika olmadı!"
+ ],
+ [
+  "ELIF",
+  "[puzzled, quiet] Hepsi kırmızı. Bir tanesi… sarı."
+ ],
+ [
+  "ELIF",
+  "[whispers, voice shaking] Hırkamla aynı yün. Üstünde… benim adım var."
+ ],
+ [
+  "ELIF",
+  "[reading slowly, trembling] Elif. Doğum… üçü on iki geçe."
+ ],
+ [
+  "DEDE",
+  "[sobbing, desperate, begging] Doğdu… ama ağlamıyor! Ne olur, bir kere ağlasın!"
+ ],
+ [
+  "TAHSILDAR",
+  "[soft, cold, tempting] Bir çaresi var, Halil Efendi. Deftere… yazalım."
+ ],
+ [
+  "ELIF",
+  "[horrified whisper] İlk borç… üçü çeyrek geçe. Ben üç dakikalıkken borçlanmışım."
+ ],
+ [
+  "ELIF",
+  "[frantic] Devamı nerede? Bu sayfa… yırtılmış!"
+ ],
+ [
+  "AYSE",
+  "[quiet, grave, close, elderly] O sayfayı… ben yırttım kızım."
+ ]
+]

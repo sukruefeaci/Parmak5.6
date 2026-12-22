@@ -1,0 +1,36 @@
+# 3. bölüm sesi: python3 ses3.py cikti.wav [olc]
+TELEFON=set(); KAPI=set(); YANKI={4,6,12,13,16}
+def YAGMUR(K,D): return [(0,.12),(K['yok'],.05),(K['kart'],.05),(K['oda'],0),(D,0)]
+exec(open('sesortak.py').read())
+def tok(b,k): q=Q(.3); ekle(np.sin(2*np.pi*(92*q+1.2*(1-np.exp(-q*60))))*np.exp(-q*24)+filt(gur(len(q)),150,1100)*np.exp(-q*55)*.6,b,k)
+def gicirti(b,s,k,f=210): q=Q(s); f_=f*(1+.25*np.sin(q*3.1)+.06*np.sin(q*23)); ekle(filt(np.sign(np.sin(2*np.pi*np.cumsum(f_)/SR))*(np.sin(2*np.pi*17*q)>-.2),300,2600)*np.sin(np.pi*q/s),b,k,.3)
+def oku(f): return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','1','-ar',str(SR),'-']),np.float32).astype(float)
+# defterlerin fısıltısı: önceki repliklerin tersten, süzülmüş hâli
+def fisilti(a,b,k,n=5):
+    dos=['../ses/10.mp3','../ses2/12.mp3','../ses3/06.mp3','../ses2/13.mp3','../ses3/12.mp3']; e=int((b-a)*SR); q=np.arange(e)/SR; z=np.minimum(q/.5,1)*np.minimum((b-a-q)/.5,1)
+    for i,f in enumerate(dos[:n]): x=filt(oku(f)[::-1],700,5000); x=x/np.std(x)*.05; ekle(np.resize(np.roll(x,int(i*7919)),e)*z*(.6+.4*np.sin(q*(1.1+i*.3)+i)),a,k,(-1)**i*(.4+i*.12))
+def adim(b,k): q=Q(.35); ekle(filt(gur(len(q)),200,1800)*np.sin(np.pi*q/.35)**2,b,k); tok(b+.24,k*.7)
+def sayfa_(b,k=.3): esinti(b,.45,k,900,5000)
+gicirti(.05,1.3,.1,170); kum(.02,.6); yukselen(0,1.9,.3); kum(K['yok'],.4); kum(K['terlik']+.4,.4); kum(K['kart'],.8)
+for b in np.arange(K['yok']+.3,K['terlik'],.85): kalp(b,.3)
+esinti(K['oda']-.1,3,.12,80,900); fisilti(K['oda']+2.6,K['rcilt']+.4,.55); fisilti(K['fisil']-.1,K['kim']+.3,1.0)
+for k_ in ('rcilt','acilt','yun'): esinti(K[k_]-.05,.6,.3); kum(K[k_]+.6,.35,1.2)
+for k_ in ('dugun','bebek','oglu','kucak'): esinti(K[k_]-.3,.8,.22,500,5000)
+for b in np.arange(K['oglu']+.2,K['omur']-.1,.9): q=Q(.12); ekle(np.sin(2*np.pi*960*q)*np.minimum(q*200,1)*np.minimum((.12-q)*200,1),b,.045)
+fisilti(K['hepsi']-.3,K['saat']+.2,1.0); yukselen(K['hepsi'],2.2,.2)
+for j,b in enumerate(np.cumsum(np.r_[0,np.linspace(.12,.04,20)])): q=Q(.05); ekle(np.sin(2*np.pi*(2300 if j%2 else 1900)*q)*np.exp(-q*150),K['saat']+b,.14)
+for o in range(2): can(K['saat']+1.35+o*1.1,.36)
+sayfa_(K['dogum']-.1); ciz(K['dogum']+1.6,1.6,.13); q=Q(4); ekle(filt(gur(len(q)),30,200)*np.exp(-q*.7)*np.minimum(q*2,1),K['kucak'],.5)
+for b in np.arange(K['kucak']+.3,K['care']-.3,1.05): kalp(b,.28)
+kum(K['care'],.6); kum(K['borc'],.5); ciz(K['borc']+.4,1.7,.16); kum(K['borcyuz']-.05,.55)
+for b in np.arange(K['borcyuz'],K['yirtik'],.72): kalp(b,.4)
+sayfa_(K['yirtik']-.05,.4); q=Q(.7); ekle(filt(gur(len(q)),1500,8000)*(gur(len(q))>.3)*np.minimum(q*20,1)*np.exp(-q*4),K['yirtik']+.75,.35)
+for o in (.3,.95,1.6): adim(K['esik']+o,.32)
+for o in (.35,1.05): adim(K['arkada']+o,.42)
+kum(K['arkada'],.5); kum(K['goz'],.7,1.4); yukselen(K['goz']-.6,1.85,.42); kum(K['son'],.95,3.4)
+# müzik
+bolge(0,K['kart'],[(26,38,45,51),(25,37,44,50)],.016,4); bolge(K['kart'],K['oda'],[Dm],.022,2.5)
+bolge(K['oda'],K['fisil'],[Dm,Bb,Ff],.017,2.4,.6,.036); bolge(K['fisil'],K['dugun'],[(26,38,44,51)],.015,4)
+bolge(K['dugun'],K['acilt'],[Bb,Ff,Cc,Dm],.018,2.6,.433,.036); bolge(K['acilt'],K['hepsi'],[Gm,Dm,Bb],.016,3.4,.85,.036); bolge(K['hepsi'],K['sari'],[(27,39,45,52),(28,40,46,53)],.018,3.5)
+bolge(K['sari'],K['dogum'],[Dm,Bb,Ff],.015,3.3,1.1,.045); bolge(K['dogum'],K['care'],[Gm,Dm,Bb],.017,3.6,.9,.04); bolge(K['care'],K['esik'],[(26,38,44,51),(25,37,43,50),(27,39,45,52)],.018,3.5); bolge(K['arkada'],K['son'],[(25,37,43,50),(28,40,46,53)],.018,3); bolge(K['son'],D,[(26,38,45,53)],.024,3.4)
+bitis()

@@ -37,3 +37,9 @@ Büyük sır: Elif doğduğu gece öldü. Dedesi onun adına 24 yıl veresiye ya
 12. **Takas**: Dede kendi yıllarını masaya koyar. Son: Tahsildar reddeder.
 13. **Son Satır**: Elif defterin kuralını bulur: yazan tahsil edemez.
 14. **Kapanış**: Tahsildar'ın borcu silinir. Son: başka bir mahallede, başka bir dükkânda aynı defter.
+
+### 3. bölümde kesinleşenler
+- Defterler, borçlunun sesini saklar (Rıza Bey "10 yıl", Ayşe Hanım "2 yıl": hastadaki oğlu için).
+- Gizli odada zaman hızlı akar: 5 dakika = 4 saat. Oda 04.00'te, süre 06.40'ta bitiyor.
+- Elif'in defteri sarı örgü kaplı, hırkasıyla aynı yün. Doğum 03.12, ilk borç 03.15, devamı yırtık.
+- Sayfayı Ayşe Hanım yırttı. Kapıyı çalan ve terliklerin sahibi oydu. 4. bölüm onun yüzünü göstererek başlar.
