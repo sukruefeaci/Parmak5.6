@@ -1,5 +1,5 @@
 # VERESİYE DEFTERİ – dizi kütüğü
-Sayfa: **Parmak Dizi** · Tür: gizem / dram, hafif gerilim · Bölüm: 2–3 dk, dikey 1080×1920, 30 fps
+Sayfa: **Bi Rivayet Studio** (@birivayetstudio) · Tür: gizem / dram, hafif gerilim · Bölüm: 2–3 dk, dikey 1080×1920, 30 fps
 Biçim: ilk 8 saniyede kanca, sonda cliffhanger ve izleyiciye soru.
 
 ## Karakterler
