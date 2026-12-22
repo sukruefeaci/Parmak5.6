@@ -20,3 +20,20 @@ Biçim: ilk 8 saniyede kanca, sonda cliffhanger ve izleyiciye soru.
 
 ## Bölümler
 1. **Vade** (2:32): Rıza Bey defterin sırrını anlatır ve gece yarısına doğru kaybolur. Deftere "Elif, 24 yıl" yazılır, Tahsildar gelir. Elif dedesinin öldüğünü söyler; Tahsildar "Defterde hâlâ borçlu görünüyor" der. Cliffhanger: DEDEM arar: "Sakın o kalemi eline alma!" Kalem çoktan Elif'in elindedir, mürekkep sayfaya damlar.
+
+## 1. sezon planı (14 bölüm, her gün 1 bölüm, 20.30)
+Büyük sır: Elif doğduğu gece öldü. Dedesi onun adına 24 yıl veresiye yazdırdı; borç Elif'in 25. yaş gününde doluyor. Dedenin 30 yılı = Elif'in 24'ü + mahalleye dağıttığı 6 yıl.
+1. **Vade**: Dedem arıyor, "kalemi eline alma!"
+2. **Mürekkep**: Damla imza sayılır. Elif gün doğumuna kadar süre alır. Dede fısıldar: "Üçüncü rafın arkası." Son: rafın arkasında kapı.
+3. **Üçüncü Raf**: Gizli oda, yüzlerce defter. Son: birinde Elif'in doğum gecesi.
+4. **Altı Ay**: Kasap Nuri'nin vadesi bugün. Son: Elif kalemi bile bile eline alır.
+5. **Faiz**: Kendi ömründen verir. Son: aynada ilk beyaz tel.
+6. **Ayşe Hanım**: "Deden ölmedi kızım. Ben o tabutu taşıdım, boştu."
+7. **Boş Mezar**: Mezardan bakkalın anahtarı çıkar. Son: anahtar dükkânın kapısına uymaz.
+8. **Fotoğraf**: 1974 karesinde dede ve Tahsildar yan yana; Tahsildar hiç yaşlanmamış.
+9. **İlk Satır**: Defterin ilk borçlusu Tahsildar'ın kendisi.
+10. **24 Yıl Önce**: Elif'in doğduğu gece. Büyük sır açılır.
+11. **Yarın 25**: Doğum gününe bir gün. Son: kapıda dede.
+12. **Takas**: Dede kendi yıllarını masaya koyar. Son: Tahsildar reddeder.
+13. **Son Satır**: Elif defterin kuralını bulur: yazan tahsil edemez.
+14. **Kapanış**: Tahsildar'ın borcu silinir. Son: başka bir mahallede, başka bir dükkânda aynı defter.
