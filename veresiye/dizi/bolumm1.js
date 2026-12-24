@@ -1,0 +1,30 @@
+// KAYITLARA GEÇTİ 1: Buzdolabı (15 sn, başa sarar)
+window.DONGU = 1;
+import { F, L, T, S, ic, at, saydam, fon, arka, rect, rr, ell, limb, yazi } from './motor.js';
+import { el } from './karakter.js';
+import { memur, genc, GT, damgaAlet } from './karakter2.js';
+import { mutfak, karanlikMutfak, ic_, masa, dolapGovde, kapak, POV } from './mutfak.js';
+import { Z, cl, yum, ara, mix, geri, yz, konus, kam, toz, B, karanlik, n0, hazirla2, baslat } from './ortak.js';
+const P = {}, K = (i, n) => B(i) + Z.rep[i].kel[n].s, KZ = Z.kesme, EL = '700 $px El';
+const buz = (x, y, r, o) => F(ell(x, y, r), { a: [x, y], r: [r, r], c: ['#a8e0ff'], al: [o, 0] }, 1, true);
+const defter = (x, y, k) => at(x, y, k, 0, () => { S(rr(-190, -34, 380, 44, 8), '#7d1f2a', 6); S('M-176 -34Q-90 -66 0 -38Q90 -66 176 -34L166 -8Q86 -34 0 -8Q-86 -34 -166 -8Z', '#fbf0d0', 5); });
+const kol = (ofs) => { S(limb([[1240, 1980], [1160, 1500], [936 + ofs, 1000]], [130, 116, 78]), { a: [900, 1000], b: [1200, 1500], c: ['#4f9aa8', '#1d4258'] }, 7, () => { for (let i = 0; i < 6; i++) T(`M${860 + i * 70} 960L${980 + i * 70} 1980`, '#d8f0ec', 8, 0.5); }); at(896 + ofs, 920, [-1.0, 1], 0.5, () => el(0, 0, 0.1, 1.9, GT[0], GT[1], 0.6)); };
+const oyku = (i, t, o) => (i === null ? yz(t, o) : konus(i, t, o));
+const sahne = (t, a, m, yanik = 1) => { fon('karanlik'); buz(540, 960, 1000, 0.35 * a * yanik); dolapGovde(); ic(rr(150, 170, 780, 1610, 24), () => { ic_(t); at(540, 860, 0.86, 0, () => memur(m)); masa(t); for (let i = 0; i < 3; i++) { const q = (t * 0.5 + i / 3) % 1; saydam(0.5 * Math.sin(q * Math.PI), () => T(`M${330 + i * 8 - 8} ${n0(1205 - q * 90)}q${n0(16 * Math.sin(t * 3 + i))} -24 0 -52`, '#ffffff', 8)); } if (m.a > 0.08) for (let i = 0; i < 4; i++) { const q = (t * 0.9 + i / 4) % 1; F(ell(n0(560 + q * 90), n0(990 - q * 40), n0(16 + q * 40)), '#ffffff', 0.3 * (1 - q)); } defter(640, 1326, 0.8); if (yanik < 1) F(rect(100, 100, 900, 1800), '#081434', 0.92 * (1 - yanik)); }); };
+const HM = { goz: 0.62, kas: [-0.1, -0.1], gul: -0.35, end: 0.2 };
+P.ac = (t, u) => { const a = 0.12 + 0.88 * yum(u / 0.5); kam(540, mix(960, 900, yum(u / 1.6)), 1 + 0.16 * yum(u / 1.7), 0, () => { sahne(t, a, oyku(0, t, { ...HM, bak: [0.3, 0.9], pit: 0.8 })); kapak(a); if (u < 0.6) kol(-820 * yum(u / 0.5)); }); };
+P.bak = (t, u) => kam(540, 830, 1.5 + u * 0.05, 0, () => sahne(t, 1, oyku(0, t, { ...HM, bak: [0, mix(0.9, 0, ara(u, 0.05, 0.25))], pit: mix(0.8, 0, ara(u, 0.05, 0.3)), goz: 0.7, kas: [-0.1, 0.5 * ara(u, 0.3, 0.6)] })));
+// dolabın içinden bakış
+const ICTEN = (t, s, g, kapi = 1, x = 540) => { kam(540, 960, s, 0, () => { fon('mutfak'); karanlik(0.25, '#081434'); at(x, 830, 1.12, 0, () => genc(g)); buz(540, 1600, 800, 0.14); POV(); toz(t, 8); if (kapi < 1) at(-200, 0, [cl(1 - kapi), 1], 0, () => { F(rect(0, -200, 1500, 2400), { a: [0, 0], b: [1500, 0], c: ['#c4dce8', '#8fb0c4', '#3a5a78'] }); for (const y of [500, 1100, 1700]) S(rr(120, y, 1260, 170, 20), '#e4f4fa', 8); }); }); };
+P.acti = (t, u) => ICTEN(t, 1.0, yz(t, { goz: 0.8, bak: [0, 0.2], kas: [0.3, 0.3], kirp: 0 }), yum(u / 0.28));
+P.bakti = (t, u) => ICTEN(t, 1.32 + u * 0.12, yz(t, { goz: mix(1, 0.5, ara(u, 0.5, 0.8)), sin: ara(u, 0.5, 0.8), bak: [Math.sin(u * 7) * 0.8, 0.4], kas: [0.2, 0.2], kirp: 0, rot: -0.03 }), 1, 530);
+P.kapatti = (t, u) => { ICTEN(t, 1.0, yz(t, { goz: 0.7, gul: -0.5, bak: [0, 0.1], end: 0.5, kirp: 0 }), 1 - yum((u - 0.05) / 0.22)); F(rect(0, 0, 1080, 1920), '#04081c', 0.93 * ara(u, 0.24, 0.32)); if (u > 0.4) kam(540, 960, 1.05, 0, () => { }); };
+P.dort = (t, u) => kam(540, 960, 1.05 + u * 0.05, -0.03, () => { F(rect(-200, -200, 1500, 2400), { a: [540, 900], r: [900, 1300], c: ['#fdf4d8', '#e8d4a0', '#a88a60'] }); for (let y = 460; y < 1900; y += 130) L(`M-200 ${y}H1300`, '#7aa8b8', 4, 0.5); L('M190 -200V2200', '#c0564a', 5, 0.6); yazi(600, 390, 760, 150, 'Gece 03.12', 118, '#2a2438', EL); L('M250 480H950', '#2a2438', 6, 0.7); yazi(600, 620, 760, 130, 'Dolabı açma', 100, '#2a2438', EL); for (let i = 0; i < 4; i++) { const g = i < 3 ? 1 : cl((u - 0.12) / 0.22); if (g > 0) L(`M${390 + i * 130} 800L${n0(390 + i * 130 - 16 * g)} ${n0(800 + 330 * g)}`, i === 3 ? '#b0121c' : '#2a2438', 24); } karanlik(0.06, '#2a1210'); });
+P.su = (t, u) => ICTEN(t, 1.2 + u * 0.03, oyku(2, t, { goz: 1.1, bak: [mix(0.6, -0.7, ara(u, 0.5, 0.9)), 0.05], kas: [0.7, 0.7], end: 0.9, gul: 0.35, yaw: 0.12, rot: 0.03 }));
+P.memur2 = (t, u) => kam(540, 830, 1.85 + u * 0.12, 0, () => sahne(t, 1, oyku(3, t, { ...HM, bak: [0, 0.1 + 0.5 * ara(u, 0.5, 0.8)], goz: 0.55 })));
+P.kasik = (t, u) => ICTEN(t, 1.06 + 0.1 * yum(u / 0.3), yz(t, { goz: 1.25, kirp: 0, bak: [mix(0, 0.8, ara(u, 0.15, 0.35)), 0.35 * ara(u, 0.15, 0.35)], kas: [0.9, 0.9], end: 0.8, gul: -0.2, kasik: geri(cl(u / 0.4)) }), 1, 480);
+P.damga = (t, u) => { const v = K(4, 1) - KZ.damga, i = u - v, sar = i > 0 ? Math.exp(-i * 9) * 26 : 0; kam(540 + sar * Math.sin(u * 95), (i > 0 ? 940 : 830) + sar * Math.cos(u * 80), i > 0 ? 1.12 : 1.4, 0, () => { if (i <= 0) sahne(t, 1, oyku(4, t, { ...HM, damga: -360 * yum(u / 0.35) - 40 })); else { fon('mutfak'); karanlik(0.25, '#081434'); at(480, 830, 1.12, 0, () => genc(yz(t, { goz: 1.3, kirp: 0, kas: [1, 1], end: 1, gul: -0.4, kasik: 1 }))); buz(540, 1600, 800, 0.14); POV(); } });
+  if (i > 0) { const g = cl(i / 0.07); F(rect(0, 0, 1080, 1920), '#fff4e0', 0.7 * cl(1 - i / 0.12)); at(540, 1190, mix(1.9, 1, g), -0.13, () => { for (const [d, w] of [[rr(-470, -170, 940, 340, 30), 26], [rr(-434, -134, 868, 268, 16), 9]]) L(d, '#d0121e', w); F(rr(-430, -130, 860, 260, 14), '#fff4e4', 0.9); yazi(0, -56, 840, 130, 'KAYITLARA', 128, '#d0121e'); yazi(0, 64, 840, 130, 'GEÇTİ', 128, '#d0121e'); }); } };
+P.kapan = (t, u) => { const a = u < 0.95 ? 1 - yum((u - 0.35) / 0.4) : u > 1.55 ? 0.12 * yum((u - 1.55) / (Z.sure - KZ.kapan - 1.58)) : 0; kam(540, 960, mix(1.12, 1, yum(u / 0.9)), 0, () => { sahne(t, a, yz(t, { ...HM, bak: [0.3, 0.9], pit: 0.8 }), 1); kapak(a); if (a < 0.02) karanlik(0.38, '#040a20'); const k = ara(u, 1.15, 1.5); if (k > 0) kol(n0(420 * (1 - k))); }); };
+baslat(P);
+hazirla2(() => { arka('mutfak', mutfak, 6); arka('karanlik', karanlikMutfak, 3); });

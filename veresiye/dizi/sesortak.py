@@ -11,7 +11,7 @@ out=np.zeros((N,2)); muz=np.zeros((N,2)); say=np.zeros(N); eko=np.zeros(N)
 def ekle(x,b,k=1,pan=0,h=None):
     h=out if h is None else h; b=int(b*SR); n=min(len(x),N-b)
     if n>0: h[b:b+n,0]+=x[:n]*k*(1-pan*.5); h[b:b+n,1]+=x[:n]*k*(1+pan*.5)
-KIS={}
+KIS={}; BASL,SONL=globals().get('BASL',.08),globals().get('SONL',.9)
 for r in R:
     i=r['id']; a=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',f'../ses{B_}/{i:02d}.mp3','-f','f32le','-ac','1','-ar',str(SR),'-']),np.float32).astype(float)
     if i in TELEFON: a=filt(a,420,2900); a=np.tanh(a/np.abs(a).max()*3)*.5+filt(gur(len(a)),900,3000)*.02
@@ -70,6 +70,6 @@ def bitis():
         for r in R: a,b=int(r['bas']*SR),int(r['son']*SR); print(r['id'],round(r['bas'],1),'fark dB',round(20*np.log10(np.std(sz[a:b])/np.std(fon[a:b])),1))
     out+=say[:,None]
     for d,k in ((.031,.1),(.053,.07),(.089,.05)): n=int(d*SR); eko[n:]+=say[:-n]*k
-    out+=eko[:,None]; out*=env([(0,0),(.08,1),(D-.9,1),(D,0)])[:,None]; out=np.tanh(out*1.25); out*=.92/np.abs(out).max()
+    out+=eko[:,None]; out*=env([(0,0),(BASL,1),(D-SONL,1),(D,0)])[:,None]; out=np.tanh(out*1.25); out*=.92/np.abs(out).max()
     with wave.open(sys.argv[1],'wb') as f: f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR); f.writeframes((out*32767).astype('<i2').tobytes())
     print('ses tamam')

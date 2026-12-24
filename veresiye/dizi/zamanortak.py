@@ -1,7 +1,7 @@
 # ortak zaman planı araçları: replik başlangıçları, plan kesmeleri, altyazı ve dudak verisi
 import json
 import os
-B_=os.environ.get('BOLUM','2'); SES=f'../ses{B_}/'; SEN=json.load(open(f'../senaryo{B_}.json')); RENK=dict(ELIF='#ffc95c',RIZA='#8fd8e0',TAHSILDAR='#ff6f61',DEDE='#b6e07a',AYSE='#e0b3e6')
+B_=os.environ.get('BOLUM','2'); SES=f'../ses{B_}/'; SEN=json.load(open(f'../senaryo{B_}.json')); RENK=dict(ELIF='#ffc95c',RIZA='#8fd8e0',TAHSILDAR='#ff6f61',DEDE='#b6e07a',AYSE='#e0b3e6',MEMUR='#ffd34d',GENC='#8fe0e8')
 A={}
 def oku(i):
     a=json.load(open(f'{SES}{i:02d}.json')); ic=False; h=[]

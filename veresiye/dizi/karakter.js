@@ -1,7 +1,7 @@
 import { F, L, T, S, ic, at, rect, rr, ell, smooth, limb, poly, yazi, KON } from './motor.js';
 const n1 = (v) => Math.round(v * 10) / 10, KB = '#6b2f2a';
 // ---------- yüz parçaları (m: ayna) ----------
-function goz(x, y, m, o, p) { // o: ayar {w,h,iris,kapak,kirpik,torba}
+export function goz(x, y, m, o, p) { // o: ayar {w,h,iris,kapak,kirpik,torba}
   at(x, y, 1, (o.egim || 0) * m, () => {
     const a = Math.max(0.03, p.goz * (1 - p.kirp)), h = o.h * a, w = o.w, X = (v) => n1(v * m);
     if (o.torba) { F(ell(0, 16, w * 1.02, 22), { a: [0, 16], r: [w * 1.05, 24], c: ['#8a4038'], al: [o.torba, 0] }); T(`M${X(-w * 0.8)} 24Q0 40 ${X(w * 0.85)} 20`, KB, 3.2, 0.6); }
@@ -13,7 +13,7 @@ function goz(x, y, m, o, p) { // o: ayar {w,h,iris,kapak,kirpik,torba}
     T(`M${X(-w * 0.72)} ${n1(-h * 0.95 - 8)}Q${X(w * 0.1)} ${n1(-h - 19)} ${X(w * 0.9)} ${n1(-h * 0.7 - 11)}`, KB, 3.4, 0.7);
   });
 }
-function agiz(x, y, p, o) {
+export function agiz(x, y, p, o) {
   at(x, y, 1, 0, () => {
     const a = p.a, W = (o.w || 42) * (1 + p.g * 0.2) * (1 - a * 0.1), sm = p.gul * 13, q = `M${n1(-W)} ${n1(-sm)}Q${n1(-W * 0.45)} ${n1(-7 - a * 7 + sm * 0.2)} 0 ${n1(-3 - a * 6 + sm * 0.35)}Q${n1(W * 0.45)} ${n1(-7 - a * 7 + sm * 0.2)} ${n1(W)} ${n1(-sm)}`;
     if (a < 0.07) { if (o.dudak) { F(`${q}Q${n1(W * 0.4)} ${n1(17 + sm * 0.4)} 0 ${n1(18 + sm * 0.4)}Q${n1(-W * 0.4)} ${n1(17 + sm * 0.4)} ${n1(-W)} ${n1(-sm)}Z`, o.dudak); T(`M-13 ${n1(8 + sm * 0.4)}H9`, '#ffc3ac', 4, 0.6); } T(`M${n1(-W - 3)} ${n1(-sm - 1)}Q0 ${n1(4 + sm * 0.95)} ${n1(W + 3)} ${n1(-sm - 1)}`, KON, 6); return; }

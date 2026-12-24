@@ -1,5 +1,5 @@
 import json,base64,urllib.request,sys,os,subprocess
-V={"ELIF":"yLicw52DLpAN2Snhr13z","RIZA":"V6jwrhELTameIoMZ1qOx","TAHSILDAR":"GYYjvYBUewPSDNmt60NS","DEDE":"0DihkedLJYKoWg7H1u4d","AYSE":"5Sv4oz4UmgctrUXTqWne"}
+V={"ELIF":"yLicw52DLpAN2Snhr13z","RIZA":"V6jwrhELTameIoMZ1qOx","TAHSILDAR":"GYYjvYBUewPSDNmt60NS","DEDE":"0DihkedLJYKoWg7H1u4d","AYSE":"5Sv4oz4UmgctrUXTqWne","MEMUR":"j82ax9yhzfYwq9lDvRWL","GENC":"UtI8LSMMDNx2i47tnKLQ"}
 B=os.environ.get("BOLUM","1"); B="" if B=="1" else B; SES="ses"+B
 L=json.load(open(f'senaryo{B}.json')); only=[int(x) for x in sys.argv[1:]] or range(len(L))
 for i in only:
