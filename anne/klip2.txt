@@ -1,0 +1,10 @@
+Photorealistic live-action feature film scene, vertical 9:16, 24fps, shot on 35mm film with anamorphic lenses, shallow depth of field, fine natural grain, real skin texture. Restrained, small, natural performances. No music. No subtitles, no on-screen text, no logos, no readable signs.
+@Image1 and @Image2 are the BOY: same face, same hair, same mustard sweater with denim collar, same office chair. @Image3 is the GUARD: same face, same navy shirt. @Audio1 is the BOY's voice. Same small mall security office, grey walls, blue monitors, grey door.
+
+New character: the MOTHER, an ordinary Turkish woman of about 33, very short and thin, dark brown hair coming loose from a ponytail, no make-up, a thin beige raincoat over a grey t-shirt, black trousers. One foot wears a flat black shoe, the other foot has only a grey sock.
+
+Shot 1 (0 to 3.5s): full-length shot, 35mm, camera locked, looking at the grey door. The door is pushed open and the mother stops in the doorway, one hand on the door frame. She is out of breath, her chest rising and falling, her hands shaking. The tall door frame makes her look small. Her full body is visible from head to feet, one shoe missing. Her eyes search the room and stop on something at the camera's side.
+Shot 2 (3.5 to 5.5s): the guard, medium close-up, looks at her, then slowly looks down toward the boy at the lower frame edge.
+Shot 3 (5.5 to 9s): close-up of the boy on the chair, 65mm, camera locked. He looks up at the guard, calm and proud, and says in Turkish in his small child voice: "Demiştim." A small satisfied smile.
+
+The mother does not speak. The guard does not speak. Sound: the door, her fast breathing, quiet office hum.
