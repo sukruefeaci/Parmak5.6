@@ -10,7 +10,7 @@ for p in PL: bas.append(t); t+=p[2]-p[1]
 D=t; g=lambda i,s:bas[i]+s-PL[i][1]
 # açılış ve kapanış zemini
 sp.run(f'ffmpeg -y -loglevel error -ss 0.35 -i klip1.mp4 -frames:v 1 {P}/ilk.png',shell=True,check=True)
-acilis(P+'/ilk.png',P+'/Ak'); kapanis(P+'/Bk'); kapak(P+'/kp.png','kapak.png')
+acilis(P+'/ilk.png',P+'/Ak'); sp.run(f'ffmpeg -y -loglevel error -ss 7.55 -i klip3.mp4 -frames:v 1 {P}/son.png',shell=True,check=True); kapanis(P+'/son.png',P+'/Bk'); kapak(P+'/kp.png','kapak.png')
 for a in 'AB': sp.run(f"ffmpeg -y -loglevel error -r 24 -i {P}/{a}k/%03d.png -pix_fmt yuv420p -crf 12 -preset veryfast {P}/{a}.mp4",shell=True,check=True)
 KAT=[]; x=bas[6]
 def alt(ad,a,b,m):
@@ -42,8 +42,8 @@ mix=mix[:N]; z=int(.6*SR); mix[-z:]*=np.linspace(1,0,z)[:,None]; mix/=max(1,np.a
 inp=[];fc=[]
 for i,p in enumerate(PL):
     tek=len(p[0])==1; inp+=['-ss',str(p[1]),'-t',f'{p[2]-p[1]:.3f}','-i',f'{P}/{p[0]}.mp4' if tek else p[0]+'.mp4']
-    fc.append(f"[{i}:v]"+{'A':'eq=gamma=1.13:saturation=1.03,','B':''}.get(p[0],'scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,eq=gamma=1.13:saturation=1.03,')+f"setsar=1,fps=24,format=yuv420p,setpts=PTS-STARTPTS[v{i}]")
-n=len(PL); fc.append(''.join(f'[v{i}]' for i in range(n))+f'concat=n={n}:v=1[k]'); fc.append("[k]noise=alls=2:allf=t,vignette=PI/9[u]"); son='u'
+    fc.append(f"[{i}:v]"+{'A':'eq=gamma=1.13:saturation=1.03,','B':'eq=gamma=1.13:saturation=1.03,'}.get(p[0],'scale=1080:1920:flags=lanczos,unsharp=5:5:0.5,eq=gamma=1.13:saturation=1.03,')+f"setsar=1,fps=24,format=yuv420p,setpts=PTS-STARTPTS[v{i}]")
+n=len(PL); fc.append(''.join(f'[v{i}]' for i in range(n))+f'concat=n={n}:v=1[k]'); fc.append("[k]noise=alls=2:allf=t[u]"); son='u'
 for j,(ad,a,b) in enumerate(KAT): inp+=['-i',f'{P}/{ad}.png']; fc.append(f"[{son}][{n+j}:v]overlay=enable='between(t,{a:.3f},{b:.3f})'[o{j}]"); son=f'o{j}'
 fc.append(f"[{son}]fade=out:st={D-.45:.2f}:d=0.45[z]"); inp+=['-f','f32le','-ar',str(SR),'-ac','2','-i',P+'/ses.raw']
 sp.run(['ffmpeg','-y','-loglevel','error']+inp+['-filter_complex',';'.join(fc),'-map','[z]','-map',f'{n+len(KAT)}:a','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000','-t',f'{D:.3f}','-c:v','libx264','-crf','20','-maxrate','11M','-bufsize','16M','-preset','veryfast','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart','anne-nedir.mp4'],check=True); print('süre',D,bas)
