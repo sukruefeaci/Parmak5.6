@@ -12,7 +12,7 @@ for i,a,b,y in S:
     s=BAS[i]+G[i][a][1]; e=BAS[i]+G[i][b][2]+.35; R.append([s-.05,e,[(t,A,1575+(j-(y.count('|')))*78,255) for j,t in enumerate(y.split('|'))]])
 for a,b in zip(R,R[1:]): a[1]=min(a[1],b[0]-.02)
 R[14][1]=31.75
-R+=[[24.35,26.0,[('Yıllar sonra',f('LibreBaskerville-Regular',52),1465,240)]],[31.85,36.8,[('“Yanında yaşlanırlarsa,',f('LibreBaskerville-Regular',64),1385,255),('onlara ‘öf’ bile deme.”',f('LibreBaskerville-Regular',64),1480,255),('İsrâ Suresi, 23. ayetten',C,1575,230)]],[41.1,46,[('Bugün sana aynı şeyi sorarsa,',f('LibreBaskerville-Regular',50),1445,255),('ilk kez soruyormuş gibi',f('LibreBaskerville-Regular',50),1520,255),('cevap ver.',f('LibreBaskerville-Regular',50),1595,255)]]]
+R+=[[24.35,26.0,[('Yıllar sonra',f('LibreBaskerville-Regular',52),1465,240)]],[31.85,36.8,[('“Yanında yaşlanırlarsa,',f('LibreBaskerville-Regular',64),1385,255),('onlara ‘öf’ bile deme.”',f('LibreBaskerville-Regular',64),1480,255),('İsrâ Suresi, 23. ayetten',C,1575,230)]],[41.1,46,[('Bugün sana aynı şeyi sorarsa,',f('LibreBaskerville-Regular',48),1505,255),('ilk kez soruyormuş gibi cevap ver.',f('LibreBaskerville-Regular',48),1585,255)]]]
 def yaz(L):
     im=Image.new('RGBA',(1080,1920)); g=Image.new('RGBA',im.size)
     for t,fo,y,al in L: assert ImageDraw.Draw(g).textlength(t,font=fo)<960,t; ImageDraw.Draw(g).text((540,y),t,font=fo,fill=(45,18,30,235),anchor='mm')
